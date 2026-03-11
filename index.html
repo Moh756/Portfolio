@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammad — Network Security Engineer</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-brand" href="#hero">M<span>.</span></a>
+    <div class="d-flex align-items-center gap-2 ms-auto">
+      <button class="theme-btn" onclick="toggleTheme()" title="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link-custom nav-link" data-num="01" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link-custom nav-link" data-num="02" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link-custom nav-link" data-num="03" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link-custom nav-link" data-num="04" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link-custom nav-link" data-num="05" href="#certs">Certs</a></li>
+        <li class="nav-item"><a class="nav-link-custom nav-link" data-num="06" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div id="particles"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7">
+        <div class="hero-content">
+          <div class="hero-badge"><span class="dot"></span> Available for opportunities</div>
+          <h1 class="hero-name">
+            <span class="first">Mohammad</span>
+          </h1>
+          <p class="hero-role">
+            <span id="typeText">Network Security Engineer</span><span class="type-cursor"></span>
+          </p>
+          <p class="hero-desc">
+            Specializing in network security, firewall systems, and infrastructure design with 5+ years of hands-on experience across enterprise environments in Amman, Jordan.
+          </p>
+          <div class="d-flex flex-wrap gap-3" style="animation:fadeInUp 0.7s ease 0.4s both">
+            <a href="#projects" class="btn-primary-custom">
+              <i class="fas fa-terminal"></i> View Projects
+            </a>
+            <a href="#contact" class="btn-outline-custom">
+              <i class="fas fa-arrow-down"></i> Download CV
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num counter" data-target="5">0</div>
+              <div class="stat-label">Years Exp</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num counter" data-target="4">0</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num counter" data-target="3">0</div>
+              <div class="stat-label">Companies</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num counter" data-target="10">0</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <div class="hero-image-wrap">
+          <div style="position:relative;display:inline-block">
+            <div class="corner-accent corner-tl"></div>
+            <div class="corner-accent corner-br"></div>
+            <div class="hero-img-frame">
+              <div class="hero-img-placeholder">
+                <i class="fas fa-shield-halved"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="row gy-5">
+      <div class="col-lg-5 reveal-left">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title mb-4">Who I <span>Am</span></h2>
+        <div class="about-bio">
+          <p>A hardworking network security professional with a passion for building resilient and secure infrastructure. I bring strong customer service instincts, multitasking ability, and sharp time management to every project.</p>
+          <p>I am proficient in enterprise-grade protective systems including Fortinet Firewall, Extreme Networks, and CCNA Routing & Switching.</p>
+        </div>
+        <div class="mt-3">
+          <span class="about-tag"><i class="fas fa-map-marker-alt me-1"></i>Amman, Jordan</span>
+          <span class="about-tag"><i class="fas fa-envelope me-1"></i>Available</span>
+          <span class="about-tag"><i class="fas fa-language me-1"></i>Arabic & English</span>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal-right">
+        <div class="section-label">Education & Background</div>
+        <h2 class="section-title mb-4">My <span>Journey</span></h2>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="edu-card">
+              <div class="year">2014 - 2018</div>
+              <h5>Bachelor Degree of Computer Network Systems</h5>
+              <a href ="https://www.wise.edu.jo/" target="_blank">World Islamic Sciences & Education University</a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="edu-card">
+              <div class="year">2025 - 2026</div>
+              <h5>System admin and technical support</h5>
+              <p> ITON IT Solutions | Amman</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="edu-card">
+              <div class="year">2021 - 2024</div>
+              <h5>Network Security Engineer</h5>
+              <p>CCS - Al Awael Specialized Technical Services | Amman</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="edu-card">
+              <div class="year">2019</div>
+              <h5>Network Engineer</h5>
+              <p>Neogenesis Technical Solutions | Amman</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label justify-content-center">Technical Arsenal</div>
+      <h2 class="section-title">My <span>Skills</span></h2>
+    </div>
+    <div class="skills-filter justify-content-center d-flex">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="networking">Networking</button>
+      <button class="filter-btn" data-filter="security">Security</button>
+      <button class="filter-btn" data-filter="development">Development</button>
+      <button class="filter-btn" data-filter="tools">Tools</button>
+    </div>
+
+    <div class="row g-3" id="skillsGrid">
+      <!-- Networking -->
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="networking">
+        <div class="skill-card"><div class="skill-cat">Networking</div><div class="skill-icon"><i class="fas fa-network-wired"></i></div><div class="skill-name">CCNA Routing & Switching</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="90"></div></div><div class="skill-level">Expert</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="networking">
+        <div class="skill-card"><div class="skill-cat">Networking</div><div class="skill-icon"><i class="fas fa-server"></i></div><div class="skill-name">Extreme Networks</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="85"></div></div><div class="skill-level">Advanced</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="networking">
+        <div class="skill-card"><div class="skill-cat">Networking</div><div class="skill-icon"><i class="fas fa-sitemap"></i></div><div class="skill-name">Huawei HCIA-Datacom</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="80"></div></div><div class="skill-level">Advanced</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="networking">
+        <div class="skill-card"><div class="skill-cat">Networking</div><div class="skill-icon"><i class="fas fa-project-diagram"></i></div><div class="skill-name">Fabric Connect</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="82"></div></div><div class="skill-level">Advanced</div></div>
+      </div>
+
+      <!-- Security -->
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="security">
+        <div class="skill-card"><div class="skill-cat">Security</div><div class="skill-icon"><i class="fas fa-fire-flame-curved"></i></div><div class="skill-name">Fortinet Firewall</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="92"></div></div><div class="skill-level">Expert</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="security">
+        <div class="skill-card"><div class="skill-cat">Security</div><div class="skill-icon"><i class="fas fa-shield-halved"></i></div><div class="skill-name">NSE4 Network Security</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="88"></div></div><div class="skill-level">Expert</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="security">
+        <div class="skill-card"><div class="skill-cat">Security</div><div class="skill-icon"><i class="fas fa-lock"></i></div><div class="skill-name">Network Security Design</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="85"></div></div><div class="skill-level">Advanced</div></div>
+      </div>
+
+      <!-- Development -->
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="development">
+        <div class="skill-card"><div class="skill-cat">Development</div><div class="skill-icon"><i class="fab fa-microsoft"></i></div><div class="skill-name">ASP.NET Core MVC</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="70"></div></div><div class="skill-level">Intermediate</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="development">
+        <div class="skill-card"><div class="skill-cat">Development</div><div class="skill-icon"><i class="fas fa-hashtag"></i></div><div class="skill-name">C#</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="68"></div></div><div class="skill-level">Intermediate</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="development">
+        <div class="skill-card"><div class="skill-cat">Development</div><div class="skill-icon"><i class="fas fa-code"></i></div><div class="skill-name">HTML / CSS / JS</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="75"></div></div><div class="skill-level">Proficient</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="development">
+        <div class="skill-card"><div class="skill-cat">Development</div><div class="skill-icon"><i class="fas fa-database"></i></div><div class="skill-name">MS SQL Server</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="72"></div></div><div class="skill-level">Proficient</div></div>
+      </div>
+      
+      <!-- Tools -->
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="tools">
+        <div class="skill-card"><div class="skill-cat">Tools</div><div class="skill-icon"><i class="fab fa-windows"></i></div><div class="skill-name">Microsoft Office</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="90"></div></div><div class="skill-level">Expert</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="tools">
+        <div class="skill-card"><div class="skill-cat">Tools</div><div class="skill-icon"><i class="fas fa-pen-nib"></i></div><div class="skill-name">Figma UI/UX</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="65"></div></div><div class="skill-level">Intermediate</div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 skill-item" data-cat="tools">
+        <div class="skill-card"><div class="skill-cat">Tools</div><div class="skill-icon"><i class="fas fa-keyboard"></i></div><div class="skill-name">Data Entry</div><div class="skill-bar-wrap"><div class="skill-bar" data-level="95"></div></div><div class="skill-level">Expert</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label justify-content-center">Work Showcase</div>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+    </div>
+    <div class="proj-filter justify-content-center d-flex">
+      <button class="filter-btn active" data-pfilter="all">All</button>
+      <button class="filter-btn" data-pfilter="network">Network</button>
+      <button class="filter-btn" data-pfilter="security">Security</button>
+      <button class="filter-btn" data-pfilter="web">Web Dev</button>
+    </div>
+    <div class="row g-4" id="projectsGrid">
+      <div class="col-md-6 col-lg-4 proj-item" data-ptag="network security">
+        <div class="project-card" onclick="openModal(0)">
+          <div class="proj-img"><i class="fas fa-fire-flame-curved"></i></div>
+          <div class="proj-body">
+            <div class="proj-tags"><span class="proj-tag">Fortinet</span><span class="proj-tag">FortiGate</span><span class="proj-tag">VLAN</span></div>
+            <div class="proj-title">Enterprise Firewall Deployment</div>
+            <div class="proj-desc">End-to-end design and deployment of Fortinet FortiGate firewall systems across multi-site enterprise networks with VLAN segmentation and policy management.</div>
+            <div class="proj-links">
+              <a href="#" class="proj-link"><i class="fas fa-info-circle"></i> Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 proj-item" data-ptag="network">
+        <div class="project-card" onclick="openModal(1)">
+          <div class="proj-img"><i class="fas fa-network-wired"></i></div>
+          <div class="proj-body">
+            <div class="proj-tags"><span class="proj-tag">Extreme</span><span class="proj-tag">Fabric Connect</span><span class="proj-tag">Campus</span></div>
+            <div class="proj-title">Campus Network Fabric</div>
+            <div class="proj-desc">Designed and configured Extreme Networks Fabric Connect for a large campus environment, enabling automated network segmentation and simplified management.</div>
+            <div class="proj-links">
+              <a href="#" class="proj-link"><i class="fas fa-info-circle"></i> Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 proj-item" data-ptag="security">
+        <div class="project-card" onclick="openModal(2)">
+          <div class="proj-img"><i class="fas fa-shield-halved"></i></div>
+          <div class="proj-body">
+            <div class="proj-tags"><span class="proj-tag">NSE4</span><span class="proj-tag">UTM</span><span class="proj-tag">IPS</span></div>
+            <div class="proj-title">Network Security Hardening</div>
+            <div class="proj-desc">Comprehensive security audit and hardening of enterprise infrastructure using Fortinet UTM, intrusion prevention, and threat intelligence feeds.</div>
+            <div class="proj-links">
+              <a href="#" class="proj-link"><i class="fas fa-info-circle"></i> Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 proj-item" data-ptag="web">
+        <div class="project-card" onclick="openModal(3)">
+          <div class="proj-img"><i class="fas fa-globe"></i></div>
+          <div class="proj-body">
+            <div class="proj-tags"><span class="proj-tag">ASP.NET</span><span class="proj-tag">C#</span><span class="proj-tag">SQL Server</span></div>
+            <div class="proj-title">IT Management Web App</div>
+            <div class="proj-desc">Full-stack web application built with ASP.NET Core MVC and Microsoft SQL Server for IT asset tracking and ticket management workflows.</div>
+            <div class="proj-links">
+              <a href="#" class="proj-link"><i class="fas fa-info-circle"></i> Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 proj-item" data-ptag="network security">
+        <div class="project-card" onclick="openModal(4)">
+          <div class="proj-img"><i class="fas fa-sitemap"></i></div>
+          <div class="proj-body">
+            <div class="proj-tags"><span class="proj-tag">Huawei</span><span class="proj-tag">HCIA</span><span class="proj-tag">Datacom</span></div>
+            <div class="proj-title">Huawei DataCom Infrastructure</div>
+            <div class="proj-desc">Network infrastructure deployment leveraging Huawei HCIA-Datacom skills for enterprise data communication systems optimization and redundancy.</div>
+            <div class="proj-links">
+              <a href="#" class="proj-link"><i class="fas fa-info-circle"></i> Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 proj-item" data-ptag="web">
+        <div class="project-card" onclick="openModal(5)">
+          <div class="proj-img"><i class="fas fa-desktop"></i></div>
+          <div class="proj-body">
+            <div class="proj-tags"><span class="proj-tag">Figma</span><span class="proj-tag">UI/UX</span><span class="proj-tag">HTML/CSS</span></div>
+            <div class="proj-title">UI/UX System Dashboard</div>
+            <div class="proj-desc">Designed and prototyped a modern network monitoring dashboard in Figma, implemented as a responsive HTML/CSS/JS interface for NOC teams.</div>
+            <div class="proj-links">
+              <a href="#" class="proj-link"><i class="fas fa-info-circle"></i> Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Project Modal -->
+<div class="modal fade" id="projModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title" id="modalTitle" style="font-family:'Syne',sans-serif;font-weight:800;color:var(--text)"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="modalBody" style="color:var(--text2)"></div>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 reveal-left">
+        <div class="section-label">Career Path</div>
+        <h2 class="section-title mb-4">Work <span>Experience</span></h2>
+        <p style="color:var(--text2);font-size:0.9rem;line-height:1.7">Over 5 years of professional experience across multiple engineering roles in network infrastructure, security systems, and technical support.</p>
+      </div>
+      <div class="col-lg-8">
+        <div class="timeline ps-4">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-period">October 2025 - January 2026</div>
+            <div class="tl-company"><a href="https://www.iton-jo.com/" target="_blank">ITON IT Solutions — Amman</a></div>
+            <div class="tl-role">Technical Support Engineer</div>
+            <div class="tl-desc">Providing enterprise-level technical support for IT infrastructure and automation systems. Diagnosing and resolving complex network and system issues while maintaining high service standards and customer satisfaction.</div>
+            <div class="tl-tags">
+              <span class="tl-tag">Technical Support</span>
+              <span class="tl-tag">IT Infrastructure</span>
+              <span class="tl-tag">Automation</span>
+              <span class="tl-tag">Troubleshooting</span>
+              <span class="tl-tag">Computer Hardware topic</span>
+              <span class="tl-tag">CCNA (Cisco Certified Network Associate 200-301)</span>
+              <span class="tl-tag">MCSA (Microsoft Certified Solutions Associate)</span>
+              <span class="tl-tag">Fortinet Firewall (FortiGate)</span>
+              <span class="tl-tag">Sophos Firewall (XGS)</span>
+              <span class="tl-tag">Endpoint Security Solutions - Acronis Cyber Protect Cloud</span>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-period">July 2021 - December 2024</div>
+            <div class="tl-company"><a href="http://alawael-jo.com/" target="_blank">Computer & Communications Systems (CCS) — Al Awael Specialized Technical Services Ltd., Amman</a></div>
+            <div class="tl-role">Network Security Engineer</div>
+            <div class="tl-desc">Led network security infrastructure projects including Fortinet firewall deployments, Extreme Networks Fabric Connect configurations, and VLAN design for enterprise clients. Conducted security assessments and implemented hardening best practices.</div>
+            <div class="tl-tags">
+              <span class="tl-tag">Fortinet</span>
+              <span class="tl-tag">Extreme Networks</span>
+              <span class="tl-tag">Firewall</span>
+              <span class="tl-tag">VLAN</span>
+              <span class="tl-tag">NSE4</span>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-period">July 2019 – December 2019</div>
+            <div class="tl-company"><a href="https://neogenesis.global/" target="_blank">Neogenesis Technical Solutions — Amman</a></div>
+            <div class="tl-role">Network Engineer</div>
+            <div class="tl-desc">Supported network infrastructure design and implementation projects. Gained practical experience in routing, switching, and network troubleshooting for corporate clients.</div>
+            <div class="tl-tags">
+              <span class="tl-tag">CCNA R&S</span>
+              <span class="tl-tag">Network Design</span>
+              <span class="tl-tag">Fortinet</span>
+              <span class="tl-tag">aruba</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CERTIFICATIONS -->
+<section id="certs">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label justify-content-center">Credentials</div>
+      <h2 class="section-title">Certifications & <span>Awards</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+          <div class="cert-date">June 2020</div>
+          <div class="cert-name">CCNA Switching & Routing</div>
+          <p style="font-size:0.8rem;color:var(--text3);margin-top:0.3rem">Cisco Certified Network Associate</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-fire-flame-curved"></i></div>
+          <div class="cert-date">September 2022</div>
+          <div class="cert-name">NSE4 Network Security Professional</div>
+          <p style="font-size:0.8rem;color:var(--text3);margin-top:0.3rem">Fortinet Network Security Expert Level 4</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-project-diagram"></i></div>
+          <div class="cert-date">December 2022</div>
+          <div class="cert-name">Extreme Fabric Connect Certified</div>
+          <p style="font-size:0.8rem;color:var(--text3);margin-top:0.3rem">Associate & Campus Fabric Installation and Configuration</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-server"></i></div>
+          <div class="cert-date">September 2023</div>
+          <div class="cert-name">Huawei HCIA-Datacom v1.0</div>
+          <p style="font-size:0.8rem;color:var(--text3);margin-top:0.3rem">Huawei Certified ICT Associate — Data Communication</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label justify-content-center">Get In Touch</div>
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+    </div>
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5 reveal-left">
+        <h4 style="font-family:'Syne',sans-serif;font-weight:700;color:var(--text);margin-bottom:1.5rem">Open to opportunities<br><span style="color:var(--accent)">in Amman & beyond.</span></h4>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="contact-info-label">Email</div>
+            <a href="mailto:mdawoodyah@yahoo.com" class="contact-info-value">mdawoodyah@yahoo.com</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <div class="contact-info-label">Phone</div>
+            <a href="tel:+962777808128" class="contact-info-value">+962 77 780 8128</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="contact-info-label">Location</div>
+            <span class="contact-info-value">Amman, Jordan</span>
+          </div>
+        </div>
+        <div class="mt-3">
+          <a href="https://www.linkedin.com/in/muhammad-al-dawodyah-7018b3184" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/Moh756" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="mailto:mdawoodyah@yahoo.com" class="social-link"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+962777808128" class="social-link"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal-right">
+        <div class="contact-card">
+          <div class="form-group">
+            <label class="form-label-custom">Your Name</label>
+            <input type="text" class="form-control-custom" id="cName" placeholder="John Smith">
+            <div class="field-error" id="cNameErr">Please enter your name.</div>
+          </div>
+          <div class="form-group">
+            <label class="form-label-custom">Email Address</label>
+            <input type="email" class="form-control-custom" id="cEmail" placeholder="john@example.com">
+            <div class="field-error" id="cEmailErr">Please enter a valid email.</div>
+          </div>
+          <div class="form-group">
+            <label class="form-label-custom">Subject</label>
+            <input type="text" class="form-control-custom" id="cSubject" placeholder="Project inquiry">
+            <div class="field-error" id="cSubjectErr">Please enter a subject.</div>
+          </div>
+          <div class="form-group">
+            <label class="form-label-custom">Message</label>
+            <textarea class="form-control-custom" id="cMessage" rows="5" placeholder="Tell me about your project..."></textarea>
+            <div class="field-error" id="cMessageErr">Please enter a message.</div>
+          </div>
+          <button class="btn-primary-custom w-100 justify-content-center" onclick="submitForm()" style="padding:0.9rem">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="success-msg" id="successMsg">
+            <i class="fas fa-check-circle me-2"></i>Message sent successfully! I'll get back to you soon.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+        <div class="footer-brand">M<span style="color:var(--text)">.</span></div>
+        <div class="footer-text mt-1">Network Security Engineer</div>
+      </div>
+      <div class="col-md-4 text-center mb-3 mb-md-0">
+        <div class="footer-text">© 2026 Mohammad. All rights reserved.</div>
+      </div>
+      <div class="col-md-4 text-center text-md-end">
+        <a href="#hero" class="back-top" title="Back to top"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<script src="script.js">
+
+</body>
+</html>
